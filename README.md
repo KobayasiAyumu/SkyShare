@@ -3,7 +3,7 @@
 サーバーを経由せず、ブラウザ同士を直接つないでファイルを転送するWebアプリケーションです。
 WebRTC技術を使用することで、**「容量制限なし」「サーバーへのアップロード不要（プライバシー保護）」「高速転送」**を実現しました。
 
-**👉 [デモサイトはこちら (Demo URL)](https:/KobayasiAyumu/.github.io/SkyShare/)**
+**👉 [デモサイトはこちら (Demo URL)](https://kobayasiayumu.github.io/SkyShare/)**
 
 ## ✨ 特徴 (Features)
 
